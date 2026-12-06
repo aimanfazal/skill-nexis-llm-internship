@@ -3,3 +3,4 @@ torch
 jupyter
 pypdf
 sentence-transformers
+gradio
