@@ -37,3 +37,4 @@ pip install -r requirements.txt
 
 - [Week 1: Generative AI and Language Model Fundamentals](week-01-llm-fundamentals/README.md)
 - [Week 2: Small Language Models](week-02-small-language-model/README.md)
+- [Week 3: Embeddings, Semantic Search, and RAG](week-03-embeddings-rag/README.md)
