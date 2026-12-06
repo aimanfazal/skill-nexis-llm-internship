@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "category": "direct",
+    "question": "What is the main topic of Document 1?"
+  },
+  {
+    "id": 2,
+    "category": "direct",
+    "question": "What key problem does Document 1 address?"
+  },
+  {
+    "id": 3,
+    "category": "direct",
+    "question": "What is the definition of [Key Term] in Document 1?"
+  },
+  {
+    "id": 4,
+    "category": "direct",
+    "question": "What algorithm or method is introduced in Document 2?"
+  },
+  {
+    "id": 5,
+    "category": "direct",
+    "question": "What are the main advantages listed in Document 2?"
+  },
+  {
+    "id": 6,
+    "category": "direct",
+    "question": "What dataset or example is used in Document 2?"
+  },
+  {
+    "id": 7,
+    "category": "direct",
+    "question": "What is the primary concept explained in Document 3?"
+  },
+  {
+    "id": 8,
+    "category": "direct",
+    "question": "What steps are involved in the process described in Document 3?"
+  },
+  {
+    "id": 9,
+    "category": "direct",
+    "question": "What limitations are mentioned in Document 3?"
+  },
+  {
+    "id": 10,
+    "category": "direct",
+    "question": "What is the final conclusion of Document 3?"
+  },
+  {
+    "id": 11,
+    "category": "multi_passage",
+    "question": "Compare the main approach in Document 1 with the approach in Document 2."
+  },
+  {
+    "id": 12,
+    "category": "multi_passage",
+    "question": "How do the advantages in Document 2 address the problem stated in Document 1?"
+  },
+  {
+    "id": 13,
+    "category": "multi_passage",
+    "question": "Summarize the key differences between the methods in Document 2 and Document 3."
+  },
+  {
+    "id": 14,
+    "category": "multi_passage",
+    "question": "Which limitations appear across both Document 1 and Document 3?"
+  },
+  {
+    "id": 15,
+    "category": "multi_passage",
+    "question": "Combine the definitions from Document 1 and Document 3 to explain how they relate."
+  },
+  {
+    "id": 16,
+    "category": "absent",
+    "question": "What is the recipe for chocolate chip cookies?"
+  },
+  {
+    "id": 17,
+    "category": "absent",
+    "question": "Who won the 2022 FIFA World Cup?"
+  },
+  {
+    "id": 18,
+    "category": "absent",
+    "question": "What is the current stock price of Apple?"
+  },
+  {
+    "id": 19,
+    "category": "absent",
+    "question": "Explain the plot of the movie Inception."
+  },
+  {
+    "id": 20,
+    "category": "absent",
+    "question": "What is the capital of Australia?"
+  }
+]
